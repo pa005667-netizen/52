@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Продуктовый магазин "У Лёши"</title>
+     <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        
+        header {
+            background-color: #d71010;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        nav {
+            background-color: #ba2828;
+            overflow: hidden;
+        }
+        
+        nav a {
+            float: left;
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+        
+        nav a:hover {
+            background-color: #ddd;
+            color: black;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        
+        .product {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin: 10px;
+            padding: 15px;
+            width: 200px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .product img {
+            max-width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        
+        .price {
+            color: #4CAF50;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        
+        footer {
+            background-color: #d42424;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 20px;
+        }
+        
+        .contact-form {
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        
+        .contact-form button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        
+        .about {
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+        <header>
+        <h1>Продуктовый магазин "У Лёши"</h1>
+        <p>Самые качественные продукты!</p>
+    </header>
+         <nav>
+        <a href="#home">Главная</a>
+        <a href="#products">Продукты</a>
+        <a href="#about">О нас</a>
+        <a href="#contact">Контакты</a>
+         </nav>
+         <div class="container">
+            
+             <div class="container">
+        <section id="home">
+            <h2>Добро пожаловать в Магазин у Лёше!</h2>
+            <p>Я вам предлагаю самые лучшие цены вы такие цены нигде не найдёте сам Шаман у нас закупается!!!!</p>
+            <img src="https://avatars.mds.yandex.net/get-altay/176734/2a000001631eea9240e13f39e6ad977d6e5b/XXL_height" alt="Наш магазин" style="width:100%; border-radius:5px;">
+        </section>
+
+       <section id="products">
+            <h2>Мои продукты</h2>
+            <div class="products">
+                <div class="product">
+                    <img src="https://avatars.mds.yandex.net/i?id=ea97a9da829dcf65bf78ebd8b759062f735aa6df-5479024-images-thumbs&n=13" alt="Овощи">
+                    <h3>Свежие овощи</h3>
+                    <p>Помидоры, огурцы, картофель и многое другое</p>
+                    <div class="price">от 50 руб/кг</div>
+                </div>
+                
+                <div class="product">
+                    <img src="https://avatars.mds.yandex.net/get-tycoon/6394088/2a000001981013f7114e7273611657ce2c40/priority-promotion" alt="Фрукты">
+                    <h3>Сезонные фрукты</h3>
+                    <p>Яблоки, груши, бананы, апельсины</p>
+                    <div class="price">от 70 руб/кг</div>
+                </div>
+                
+                <div class="product">
+                    <img src="https://avatars.mds.yandex.net/i?id=ed97164f52ddc194c449b6e452686711_l-4507927-images-thumbs&n=13" alt="Молочные продукты">
+                    <h3>Молочные продукты</h3>
+                    <p>Молоко, кефир, сыр, йогурты</p>
+                    <div class="price">от 60 руб</div>
+                </div>
+                
+                <div class="product">
+                    <img src="https://avatars.mds.yandex.net/i?id=c32a14885ff5ece08a204a9c59bba431fc0d6bdd-5207916-images-thumbs&n=13" alt="Мясо">
+                    <h3>Мясо и птица</h3>
+                    <p>Говядина, свинина, курица</p>
+                    <div class="price">от 300 руб/кг</div>
+                </div>
+                
+                <div class="product">
+                    <img src="https://avatars.mds.yandex.net/i?id=53e4b82487c5db748c7330b4784074790eb97e42-5501746-images-thumbs&n=13" alt="Хлеб">
+                    <h3>Хлебобулочные изделия</h3>
+                    <p>Свежий хлеб, булочки, выпечка</p>
+                    <div class="price">от 40 руб</div>
+                </div>
+                
+                <div class="product">
+                    <img src="https://i.pinimg.com/originals/17/53/07/17530782da06b17d1e6654526dbde2be.jpg" alt="Напитки">
+                    <h3>Напитки</h3>
+                    <p>Соки, вода, газированные напитки</p>
+                    <div class="price">от 50 руб</div>
+                </div>
+
+                <div class="product">
+                    <img src="https://avatars.dzeninfra.ru/get-zen_doc/5249897/pub_60da0f507a4943242914580a_60da48267a4943242999cee3/scale_1200" alt="Мороженое">
+                    <h3>Мороженое</h3>
+                    <p>фруктовое, ягодное, шоколадное, ореховое</p>
+                    <div class="price">от 100 руб</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>О моём магазине</h2>
+            <div class="about">
+                <p>Я работаю на рынке уже более 5 лет и за это время заслужил доверие тысяч покупателей и нету жалоб. Мой магазин предлагает только свежие и качественные продукты от проверенных поставщиков.</p>
+                <p>Моя миссия - чтоб все люди были сыты и не голодали.</p>
+                <p>Я стараюсь дальше продвигать свой мазагин чтоб о нём знал весь мир.</p>
+            </div>
+        </section>
+        <section id="contact"></section>
+        <h2>Свяжитесь со мной</h2>
+            <div class="contact-form">
+                <form>
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="email" placeholder="Ваш email" required>
+                    <input type="tel" placeholder="Ваш телефон">
+                    <textarea placeholder="Ваше сообщение" rows="5" required></textarea>
+                    <button type="submit">Отправить сообщение</button>
+                </form>
+            </div>
+            
+            <h3>Мой контакт</h3>
+            <p>Адрес: ул. Пушкина, д.Калатушкина, г. Москва</p>
+            <p>Телефон: +7 (904) 777-75-43</p>
+            <p>Email: lexa228@gmail.com</p>
+            <p>Часы работы: Пн-Вс: 8:00-22:00</p>
+        </section>
+    </div>
+    
+    <footer>
+        <p>2025 Продуктовый магазин "У Лёше". Все легально и чисто.</p>
+    </footer>
+</body>
+</html>
